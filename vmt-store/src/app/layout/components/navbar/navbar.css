@@ -1,0 +1,35 @@
+
+.navbar {
+  height: 70px;
+  min-height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  box-sizing: border-box;
+}
+
+.navbar h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #172033;
+  margin: 0;
+}
+
+.navbar button {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.navbar button:hover {
+  background: #fecaca;
+}

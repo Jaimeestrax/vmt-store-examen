@@ -1,0 +1,25 @@
+<h1>Iniciar sesión</h1>
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <label>Correo
+        <input type="email" placeholder="correo@ejemplo.com" formControlName="correo">
+    </label>
+    @if (form.controls.correo.touched && form.controls.correo.errors) {
+        @if (form.controls.correo.errors['required']) {
+            <p class="error">El correo es obligatorio.</p>
+        }
+
+        @if (form.controls.correo.errors['email']) {
+            <p class="error">Ingresa un correo electrónico válido.</p>
+        }
+    }
+
+    <label>Contraseña
+        <input type="password" formControlName="password">
+    </label>
+    @if (form.controls.password.touched && form.controls.password.errors?.['required']) {
+        <p class="error">La contraseña es obligatoria.</p>
+    }
+
+    <button type="submit" [disabled]="!form.valid">Ingresar</button>
+    <p class="muted">{{ mensaje() }}</p>
+</form>
